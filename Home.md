@@ -9,7 +9,7 @@ If you need any help with our plugins, including any questions to ask, any bugs 
 
 # Download & Installation
 ### How to Install
-To install the plugin, [visit our Spigot page](https://www.spigotmc.org/resources/coldpouch.118795/) and hit the big download button. This will download a jar file. Make sure your server is turned off first, and then put that jar file into your server's /plugins folder. After your server is finished starting up, you should be able to find a MinecordBridge folder in the /plugins/MinecordBridge directory, which contains all of the configuration files and data files for MinecordBridge.
+To install the plugin, [visit our Spigot page](https://www.spigotmc.org/resources/minecordbridge.118797/) and hit the big download button. This will download a jar file. Make sure your server is turned off first, and then put that jar file into your server's /plugins folder. After your server is finished starting up, you should be able to find a MinecordBridge folder in the /plugins/MinecordBridge directory, which contains all of the configuration files and data files for MinecordBridge.
 
 # Dependencies
 **MinecordBridge** works as it is out of the box! No dependency required.
